@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+
+# Environnement
+.venv
+.env
+
+# Données générées
+data/chroma_db*/
+data/figures/
+
+# Support de cours (non versionné)
+*.pdf
+!data/manuels/*.pdf

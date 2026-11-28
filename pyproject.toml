@@ -1,0 +1,27 @@
+[project]
+name = "sav-agentique-mcp"
+version = "0.1.0"
+description = "Service après-vente agentique : orchestrateur LangGraph, agent documentaire (RAG multimodal via MCP) et agent garantie"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.0.0",
+    "ipykernel>=7.0.0",
+    "langchain>=1.0.0",
+    "langchain-chroma>=1.0.0",
+    "langchain-ollama>=1.0.0",
+    "langchain-openai>=1.0.0",
+    "langgraph>=1.0.0",
+    "mcp[cli]>=2.3.0",
+    "pillow>=11.0.0",
+    "pymupdf>=1.26.0",
+    "python-dotenv>=1.1.0",
+]
+
+[tool.uv]
+# Derniers wheels disponibles pour macOS Intel (évite une compilation depuis les sources)
+constraint-dependencies = [
+    "onnxruntime<=1.23.2; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "pymupdf<=1.28.2; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "cryptography<=48.0.1; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+]
